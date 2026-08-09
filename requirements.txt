@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+pandas>=2.0.0
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
+langgraph>=0.2.0
+google-genai>=0.1.0
+pyngrok>=7.0.0
